@@ -245,14 +245,13 @@
             </intent-filter>
         </activity-alias>
 
-        <!-- Status bar settings (System category) -->
+        <!-- Status bar settings. No entry of its own in Settings: its status bar page (QPR2) links here -->
         <activity-alias
             android:name=".statusbar.StatusBarSettings"
             android:exported="true"
             android:label="@string/status_bar_title"
             android:targetActivity="PartsActivity">
             <intent-filter>
-                <action android:name="com.android.settings.action.IA_SETTINGS" />
                 <action android:name="org.lineageos.lineageparts.STATUS_BAR_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
